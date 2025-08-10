@@ -4,7 +4,7 @@ publishDate: 07/08/2024
 description: Un Bot de discord.
 category: blog
 image: {
-    src: "/alts.webp",
+    src: "alts.webp",
     alt: "Logo bot alts"
 }
 ---
